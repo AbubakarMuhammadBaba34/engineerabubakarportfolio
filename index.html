@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abubakar Muhammad Baba — Software Engineering Student</title>
+<meta name="description" content="Portfolio of Abubakar Muhammad Baba, Software Engineering student at North West University, Kano.">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand">Abubakar<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="wrap hero">
+  <div class="reveal">
+    <p class="eyebrow">whoami</p>
+    <h1>Abubakar Muhammad Baba</h1>
+    <p style="font-size:1.1rem;color:var(--text-dim);max-width:520px;">
+      Level 200 Software Engineering student at North West University, Kano —
+      learning to build clean, responsive interfaces with HTML, CSS and JavaScript.
+    </p>
+
+    <div class="terminal" style="max-width:520px;">
+      <div class="terminal-bar">
+        <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
+        <span class="terminal-title">abubakar@kano-lab: ~</span>
+      </div>
+      <div class="terminal-body" id="terminal-body" data-lines='[
+        {"prompt":"$","text":"whoami"},
+        {"prompt":">","text":"Abubakar Muhammad Baba — Software Engineering, Lvl 200"},
+        {"prompt":"$","text":"cat focus.txt"},
+        {"prompt":">","text":"HTML • CSS • JavaScript — building responsive, animated UI"},
+        {"prompt":"$","text":"status"},
+        {"prompt":">","text":"freeCodeCamp: Responsive Web Design — certified ✔"}
+      ]'></div>
+    </div>
+
+    <div class="hero-actions">
+      <a href="projects.html" class="btn btn-primary">View Projects</a>
+      <a href="certificates.html" class="btn btn-ghost">View Certificate</a>
+    </div>
+    <div class="hero-tags">
+      <span class="tag">HTML5</span>
+      <span class="tag">CSS3</span>
+      <span class="tag">JavaScript</span>
+      <span class="tag">Responsive Design</span>
+    </div>
+  </div>
+
+  <div class="hero-photo-wrap reveal">
+    <div class="hero-photo-frame">
+      <img src="assets/img/profile.jpg" alt="Portrait of Abubakar Muhammad Baba" class="hero-photo">
+    </div>
+    <div class="badge-live"><span class="pulse"></span> Open to freelance &amp; internship</div>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <p class="eyebrow">./quick-facts</p>
+    <div class="grid grid-3">
+      <div class="card reveal">
+        <div class="card-icon">01_UNIVERSITY</div>
+        <h3>North West University, Kano</h3>
+        <p>Faculty of Computing — Software Engineering, Level 200.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">02_CERTIFICATION</div>
+        <h3>freeCodeCamp</h3>
+        <p>Responsive Web Design certified — verified link in Certificates.</p>
+      </div>
+      <div class="card reveal">
+        <div class="card-icon">03_FOCUS</div>
+        <h3>Frontend Fundamentals</h3>
+        <p>Building layout, responsiveness and interaction with vanilla web tech.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== MEDIA SECTION (Audio + Video) ===================== -->
+<section class="section" id="media">
+  <div class="wrap">
+    <p class="eyebrow">./media</p>
+    <h2>Audio &amp; Video</h2>
+    <p class="section-lead">A short intro video and an audio recording I wanted to share.</p>
+
+    <div class="media-grid">
+
+      <!-- AUDIO CARD -->
+      <div class="media-card reveal">
+        <h3>🎧 Audio</h3>
+        <p class="media-sub">Ramadan Tafseer 01 (1447AH) — Hausa, Prof. Isa Ali Pantami (CON)</p>
+        <audio controls preload="none">
+          <source src="assets/audio/ramadan-tafseer-01.m4a" type="audio/mp4">
+          Your browser does not support the audio element.
+        </audio>
+        <p class="note">File: assets/audio/ramadan-tafseer-01.m4a</p>
+      </div>
+
+      <!-- VIDEO CARD -->
+      <div class="media-card reveal">
+        <h3>🎬 Short Intro Video</h3>
+        <p class="media-sub">Plays right here on the page — no need to leave the site.</p>
+
+        <div class="video-frame">
+          <video id="intro-video" controls preload="metadata" poster="assets/video/intro-poster.jpg">
+            <source src="assets/video/intro.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+        </div>
+
+        <div class="video-actions">
+          <a href="https://www.youtube.com/@YOUR_CHANNEL_HERE"
+             target="_blank" rel="noopener" class="btn-youtube">
+            ▶ Watch on YouTube
+          </a>
+        </div>
+        <p class="note">
+          Don't forget to update the YouTube link above with your actual video URL.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- =================== END MEDIA SECTION =================== -->
+
+<footer>
+  <div class="wrap footer-row">
+    <p class="muted" style="margin:0;font-family:var(--font-mono);font-size:.82rem;">© <span class="year"></span> Abubakar Muhammad Baba</p>
+    <div class="footer-links">
+      <a href="mailto:abubakarmuhammadbaba34@gmail.com">Email</a>
+      <a href="contact.html">Contact</a>
+      <a href="certificates.html">Certificate</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
